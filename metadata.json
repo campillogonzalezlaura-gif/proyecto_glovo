@@ -1,0 +1,6 @@
+{
+  "name": "Glovo Ops Hub",
+  "description": "Panel de gestión de incidencias operativas y reportes diarios para la plataforma Glovo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
